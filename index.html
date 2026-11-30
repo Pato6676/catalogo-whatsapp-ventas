@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CatalogoExpress WhatsApp</title>
+  <meta name="description" content="Catálogo en línea con pedidos por WhatsApp.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config-tienda.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="loading">
+  <noscript><p class="fatal">Esta tienda necesita JavaScript para funcionar.</p></noscript>
+  <p id="fatal" class="fatal" hidden></p>
+
+  <header class="topbar">
+    <div class="wrap bar">
+      <div class="brand">
+        <span id="logoSlot"></span>
+        <div class="brand-text">
+          <h1 id="storeName">Tienda</h1>
+          <p id="storeTagline" hidden></p>
+        </div>
+      </div>
+      <button id="btnCart" class="btn-cart" type="button" aria-label="Abrir carrito">
+        <span aria-hidden="true">🛒</span><span id="cartCount" class="badge" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="tools">
+      <input id="search" type="search" placeholder="Buscar productos…" aria-label="Buscar productos" autocomplete="off" maxlength="80">
+      <select id="sort" aria-label="Ordenar">
+        <option value="rel">Orden original</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="az">Nombre A–Z</option>
+      </select>
+    </div>
+    <nav id="chips" class="chips" aria-label="Categorías"></nav>
+    <p id="resultInfo" class="muted small" aria-live="polite"></p>
+    <section id="grid" class="grid" aria-label="Productos"></section>
+    <div id="empty" class="empty" hidden><p id="emptyText"></p></div>
+  </main>
+
+  <footer class="wrap foot">
+    <div id="footerInfo"></div>
+    <button id="btnStudio" class="link" type="button">⚙ Estudio de tienda</button>
+    <p class="muted small">Hecho con CatalogoExpress WhatsApp</p>
+  </footer>
+
+  <button id="cartBar" class="cart-bar" type="button" hidden><span aria-hidden="true">🛒</span> <span id="cartBarText"></span></button>
+
+  <dialog id="dlgProduct" aria-label="Detalle del producto"></dialog>
+  <dialog id="dlgCart" aria-label="Carrito"></dialog>
+  <dialog id="dlgPin" aria-label="PIN del estudio"></dialog>
+  <dialog id="dlgEditor" aria-label="Estudio de tienda" data-backdrop="off"></dialog>
+  <div id="toasts" popover="manual" aria-live="polite"></div>
+</body>
+</html>
