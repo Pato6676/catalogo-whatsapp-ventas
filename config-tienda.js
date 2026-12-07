@@ -10,7 +10,7 @@ window.CONFIG_TIENDA = {
   tienda: {
     nombre: 'Casa Miel',
     eslogan: 'Repostería artesanal hecha con cariño',
-    whatsapp: '5512345678',            // ← CAMBIA ESTE NÚMERO (10 dígitos MX o con código de país)
+    whatsapp: '528123773646',          // ← CAMBIA ESTE NÚMERO (10 dígitos MX o con código de país)
     ciudad: 'Ciudad de México · Roma Norte',
     recoger: 'Lun–Sáb de 10:00 a 18:00 en Calle Durango 100, Roma Norte.',
     envio: 'Entrega local en CDMX centro y sur con 24 h de anticipación.',
